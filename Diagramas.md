@@ -1,2 +1,2 @@
 # Diagramas de Clase
-![Diagrama Unity](https://drive.google.com/file/d/10yO0OLE0LnJiBCp81aXrd9iTYoVpEHOr/view?usp=sharing)
+![Diagrama Unity](https://lucid.app/lucidchart/invitations/accept/deb0b59c-e923-4b90-9291-8be7da2e97c5)
