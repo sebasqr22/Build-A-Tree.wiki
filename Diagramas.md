@@ -3,6 +3,6 @@
 **Diagrama Arboles Splay y Btree**
 ![Diagrama Arboles Splay y Btree](https://github.com/sebasqr22/Build-A-Tree/blob/main/Diagramas%20Arboles.png)
 **Diagrama AVL**
-![](https://github.com/sebasqr22/Build-A-Tree/blob/main/Diagramas/AVLTree.png)
+![Diagrama AVL](https://github.com/sebasqr22/Build-A-Tree/blob/main/Diagramas/AVLTree.png)
 **Diagrama de Arquitectura**
 ![Arquitectura](https://github.com/sebasqr22/Build-A-Tree/blob/main/GameDiagram%20(2).png)
