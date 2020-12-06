@@ -1,4 +1,4 @@
-Bienvenido a la wiki de Build-A-Tree!
+**Bienvenido a la wiki de Build-A-Tree!**
 
 Un proyecto orientado a la creación de un video juego inspirado en "Smash Bros" utilizando el motor de juegos Unity.
 
