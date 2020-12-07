@@ -12,4 +12,13 @@ Los tokens se pueden recolectar con solo collisionar contra ellos con los person
 
 El spawner es el objeto encargado de hacer aparecer los diferentes tokens o poderes, este reacciona a las señales que envía el servidor. El servidor envía un booleano que indica si se debe lanzar un objeto ya sea token o poder, si la señal es true se elegirá un objeto prefabricado de un array que contiene los nombres de cada uno de estos objetos, luego envía el nombre a una función que se encarga de instanciar el objeto y hacerlo aparecer en la posición del spawner, este se encuentra en la parte superior de la pantalla.
 
-**Servidor Java**
+**Servidor**
+El servidor consta de dos partes una realizada en Java y la otra realizada en C#, estos se comunican por medio de sockets cada parte posee una clase que está  escuchando un puerto por medio de un serversocket y otra que envía la información a un al serversocket determinado.
+
+Cada personaje posee un cliente que envía la información de los tokens recolectados al serversocket donde escucha el servidor de Java, el cliente envía el dato númerico del token recolectado al servidor y luego este lo ingresa al árbol que está formando el jugador.
+
+El servidor de Java contiene un cliente que envía la información de los cambios de challenges y los puntos obtenidos por el jugador al finalizar el challenge al servidor de C# que indica el cambio de challenges en pantalla y le dá los puntos obtenidos a cada personaje. Los puntos se envían en forma númerica igual que los challenges que al llegar al servidor de C# pasan por una función que indica que challenge es el que se recibió.
+
+Los challenges cambian cada 20 segundos y existen 4 tipos de challenges que son los siguientes: BST,AVL,SPLAY y BTREE. Al cambiar de challenge se elimina el árbol anterior de cada jugador y se les otorga uno nuevo de acuerdo al challenge actual a los jugadores, esto se notifica al servidor de C#. La clase jugador ubicada en el servidor Java es la que almacena la información de los árboles.
+
+
